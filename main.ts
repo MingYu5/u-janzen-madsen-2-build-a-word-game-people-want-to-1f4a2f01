@@ -1,13 +1,18 @@
-// Skeleton Chain (Node 22, standard library only): the game is this directory's
-// game/ folder, plain static files a desktop browser loads offline (game/index.html and its ES
-// modules, no library and no network request), and the program hands it in. It copies game/ and
-// screenshots/ from beside this file to /output and writes /output/dossier.json, the summary the
-// judge reads, with the vendored make.fun library. Skeleton Chain is an original word game: each
-// round shows a word stripped to its consonant "bones" and the player types the whole word; every
-// solved word chains the next one on, since the next word's bones must start with the last bone
-// of the word just solved. Ten rounds, three bones, thirty seconds a word, with a how-to-play
-// screen, letter-by-letter feedback, vowel hints and an end screen. Put your 3 or 4 PNG or JPEG
-// screenshots in screenshots/ (the first by name is the cover) and run it.
+// Skeleton Chain (Node 22, standard library only): the game is this
+// directory's game/ folder, plain static files a desktop browser loads
+// offline (game/index.html and its ES modules, no library and no network
+// request), and the program hands it in. It copies game/ and screenshots/
+// from beside this file to /output and writes /output/dossier.json, the
+// summary the judge reads, with the vendored make.fun library.
+// Skeleton Chain is an original word game: each round shows a word
+// stripped to its consonant "bones" plus a category hint, and the player
+// types the whole word; every solved word chains the next one on, since
+// the next word's bones must start with the last bone of the word just
+// solved. Ten rounds, three lives, thirty seconds a word, with a
+// how-to-play screen, letter-by-letter feedback, vowel hints and an end
+// screen. screenshots/ holds three 1280x800 JPEGs (start, play, end);
+// the first by name is the cover. The entry is deterministic: two runs
+// of this program write byte-identical dossier.json files.
 //
 // Serve it locally with `node serve.ts`, then open http://localhost:8080.
 // Outside the grader's container, MAKEFUN_OUTPUT_DIR stands in for /output:
